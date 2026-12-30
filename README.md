@@ -271,3 +271,9 @@ Anything else (for example a coyote or pigeon) needs a custom-trained model.
   (tested 2026-11-29: focus motor detected, six lens positions gave identical photos). Replacement needed.
 - The Pi runs hot under constant detection; fit the official Pi 5 Active Cooler.
 - Aim calibration and Auto firing haven't been tested end to end on the real turret yet.
+
+## Design credit
+
+Thanks to [MLWeber](https://github.com/MLWeber) for designing [TaubenTurret](https://github.com/MLWeber/taubenturret) and sharing the [3D models and parts list](https://makerworld.com/de/models/2801562-taubenturret-automated-pigeon-deterrent) and [assembly guide](docs/taubenturret-assembly.pdf). Rainbringer uses that frame with changes to the axle and drive mounts.
+
+The original TaubenTurret 3MF files list the design license as CC BY-NC-SA.
