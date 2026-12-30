@@ -1,4 +1,4 @@
-# Rainbringer MK-1
+# Rainbringer MK-2
 
 A camera-guided water-gun turret: Raspberry Pi 5 (2 GB) + Camera Module 3 + PCA9685 servo driver,
 two MG996R servos (pan + tilt), and a relay that fires the water gun. Built on the printed

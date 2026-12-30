@@ -1,5 +1,5 @@
 """
-Rainbringer MK-1 - UI preview on a PC (no Pi, no servos, no camera needed)
+Rainbringer MK-2 - UI preview on a PC (no Pi, no servos, no camera needed)
 
 Runs the real turret_vision.py control panel with pretend hardware:
   - a drawn scene with a bottle that drifts left and right (the "camera")
@@ -149,7 +149,7 @@ class FakeDetector:
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Rainbringer control panel preview with pretend hardware")
+    ap = argparse.ArgumentParser(description="Rainbringer MK-2 control panel preview with pretend hardware")
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--person", action="store_true", help="a person walks through every 20 s")
     args = ap.parse_args()

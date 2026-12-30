@@ -544,7 +544,7 @@ def draw(frame, dets, names, turret):
 # ------------------------------ web page ------------------------------
 PAGE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rainbringer MK-1</title>
+<title>Rainbringer MK-2</title>
 <script>try{var t=localStorage.getItem('rb-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Share+Tech+Mono&family=Press+Start+2P&family=VT323&family=IBM+Plex+Mono:wght@400;600&family=Fredoka:wght@500;600;700&display=swap">
 <style>
@@ -587,7 +587,7 @@ header{display:flex;align-items:center;gap:22px;padding:18px 28px 12px;flex-wrap
  width:min(100%,max(616px,calc((100vh - 250px) * 16 / 9 + 56px)))}
 .logo{display:inline-block;font-family:var(--logofont);font-size:var(--logosize);font-weight:800;white-space:nowrap;
  letter-spacing:var(--logols);text-transform:var(--case);line-height:1;text-shadow:1.5px 1.5px 0 var(--light)}
-.logo .mk{color:var(--accent);font-weight:600;margin-left:.18em}
+.logo .mk{color:var(--accent);font-weight:600}
 .modes{display:flex;gap:20px;font-size:19px;text-transform:var(--case)}
 .modes button{position:relative;border:0;background:none;color:var(--muted);font:inherit;font-weight:500;padding:4px 0;cursor:pointer;text-transform:inherit}
 .modes button:hover{color:var(--ink)}
@@ -736,7 +736,7 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outli
  .hintbar{display:none}}
 </style></head><body>
 <header>
- <div class="logo">rainbringer<span class="mk">mk-1</span></div>
+ <div class="logo">Rainbringer <span class="mk">MK-2</span></div>
  <nav class="modes" aria-label="Mode">
   <button id="m_manual" onclick="setMode('manual')">manual<svg class="scribble" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true"><path d="M2 3 L24 2 Q40 5 66 2 L98 3"/></svg></button>
   <button id="m_auto" onclick="setMode('auto')">auto<svg class="scribble" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true"><path d="M2 3 L24 2 Q40 5 66 2 L98 3"/></svg></button>
