@@ -277,3 +277,9 @@ Anything else (for example a coyote or pigeon) needs a custom-trained model.
 Thanks to [MLWeber](https://github.com/MLWeber) for designing [TaubenTurret](https://github.com/MLWeber/taubenturret) and sharing the [3D models and parts list](https://makerworld.com/de/models/2801562-taubenturret-automated-pigeon-deterrent) and [assembly guide](docs/taubenturret-assembly.pdf). Rainbringer uses that frame with changes to the axle and drive mounts.
 
 The original TaubenTurret 3MF files list the design license as CC BY-NC-SA.
+
+## Build notes
+
+- **Bolts and screws.** If you're building the original TaubenTurret, you'll need to buy the bolts and screws separately.
+- **Servo fit.** The rotating heads on my servos were too large for the openings in the printed parts. Check the fit with your own servos before final assembly. You may need to widen the openings in the model and reprint the parts.
+- **My workaround.** I didn't want to wait another couple of hours for a reprint, so I used the hot tip of a glue gun to melt back a little plastic around the openings until the servo heads fit.
