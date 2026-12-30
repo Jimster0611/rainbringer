@@ -272,6 +272,12 @@ Anything else (for example a coyote or pigeon) needs a custom-trained model.
 - The Pi runs hot under constant detection; fit the official Pi 5 Active Cooler.
 - Aim calibration and Auto firing haven't been tested end to end on the real turret yet.
 
+## License
+
+Rainbringer's Python code and Arduino sketches are free software under the [GNU General Public License, version 3 or later](LICENSE) (`GPL-3.0-or-later`), matching [TaubenTurret's software license](https://github.com/MLWeber/taubenturret/blob/main/license_header.txt).
+
+This license covers the software only. The 3D designs, assembly guide and wiring photos retain their respective terms.
+
 ## Design credit
 
 Thanks to [MLWeber](https://github.com/MLWeber) for designing [TaubenTurret](https://github.com/MLWeber/taubenturret) and sharing the [3D models and parts list](https://makerworld.com/de/models/2801562-taubenturret-automated-pigeon-deterrent) and [assembly guide](docs/taubenturret-assembly.pdf). Rainbringer uses that frame with changes to the axle and drive mounts.
