@@ -46,7 +46,7 @@ Replace `piuser` and `raspberrypi.local` with the Pi's username and network addr
 | `3D prints/Original download` | The untouched taubenturret 3MF files. |
 | `3D prints/Older versions` | Earlier edits, kept for reference. |
 | `Arduino code (old)` | Sketches from before the switch to the Pi. |
-| `Old coyote version/turret.py` | Earlier Pi idea that asked Gemini "is this a coyote?". Not used now. |
+| `Old coyote version/turret.py` | Earlier Pi idea. Not used now. |
 
 ### Latest 3D parts
 - `taubenturret_bambu(2)_axle43mm_T90.3mf` (plate 7): watergun bracket with the tower axle built in, 43 mm long, T tabs turned 90°.
