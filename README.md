@@ -282,7 +282,7 @@ This license covers the software only. The 3D designs, assembly guide and wiring
 
 Thanks to [MLWeber](https://github.com/MLWeber) for designing [TaubenTurret](https://github.com/MLWeber/taubenturret) and sharing the [3D models and parts list](https://makerworld.com/de/models/2801562-taubenturret-automated-pigeon-deterrent) and [assembly guide](docs/taubenturret-assembly.pdf). Rainbringer uses that frame with changes to the axle and drive mounts.
 
-The original TaubenTurret 3MF files list the design license as CC BY-NC-SA.
+MLWeber's original TaubenTurret 3D designs and Rainbringer's adaptations of those designs are licensed under [CC BY-NC-SA 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ## Build notes
 
