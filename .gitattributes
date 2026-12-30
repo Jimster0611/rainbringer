@@ -1,0 +1,8 @@
+*.3mf binary
+*.stl binary
+*.png binary
+*.pdf binary
+*.py text eol=lf
+*.ino text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
